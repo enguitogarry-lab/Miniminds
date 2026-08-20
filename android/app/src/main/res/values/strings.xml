@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">WonderSparks</string>
+    <string name="title_activity_main">WonderSparks</string>
+    <string name="package_name">com.wondersparks.app</string>
+    <string name="custom_url_scheme">com.wondersparks.app</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "WonderSparks - Kids AI Topic Explorer & Spell Studio",
+  "description": "An interactive, kid-friendly AI learning and search app powered by Gemini. Explore topics, master exact spelling and colors, save lessons, chat with AI Buddy, and get personalized recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
